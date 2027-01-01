@@ -59,79 +59,79 @@ The global Identity and Access Management (IAM) and Identity Governance & Admini
 
 ## 🛠️ Open-Source GitHub Projects
 
-- **[Keycloak](https://github.com/keycloak/keycloak)** [![GitHub stars](https://img.shields.io/github/stars/keycloak/keycloak?style=social&color=white)](https://github.com/keycloak/keycloak/stargazers)  
+- **[Keycloak](https://github.com/keycloak/keycloak)** [![GitHub_Stars](https://img.shields.io/github/stars/keycloak/keycloak?style=social&color=white)](https://github.com/keycloak/keycloak/stargazers)  
   Enterprise open-source IAM server featuring hierarchical nested groups, group attributes, default groups, fine-grained group admin permissions, and OIDC/SAML group claim mappers.
 
-- **[Better Auth (Organization Plugin)](https://github.com/better-auth/better-auth)** [![GitHub stars](https://img.shields.io/github/stars/better-auth/better-auth?style=social&color=white)](https://github.com/better-auth/better-auth/stargazers)  
+- **[Better Auth (Organization Plugin)](https://github.com/better-auth/better-auth)** [![GitHub_Stars](https://img.shields.io/github/stars/better-auth/better-auth?style=social&color=white)](https://github.com/better-auth/better-auth/stargazers)  
   TypeScript authentication framework featuring a built-in Organization and Teams plugin for managing multi-tenant member roles, invitations, and dynamic permissions.
 
-- **[Authentik](https://github.com/goauthentik/authentik)** [![GitHub stars](https://img.shields.io/github/stars/goauthentik/authentik?style=social&color=white)](https://github.com/goauthentik/authentik/stargazers)  
+- **[Authentik](https://github.com/goauthentik/authentik)** [![GitHub_Stars](https://img.shields.io/github/stars/goauthentik/authentik?style=social&color=white)](https://github.com/goauthentik/authentik/stargazers)  
   Flexible open-source Identity Provider supporting parent-child group hierarchies, dynamic group binding via Python policy expressions, and SCIM 2.0 group provisioning.
 
-- **[Teleport](https://github.com/gravitational/teleport)** [![GitHub stars](https://img.shields.io/github/stars/gravitational/teleport?style=social&color=white)](https://github.com/gravitational/teleport/stargazers)  
+- **[Teleport](https://github.com/gravitational/teleport)** [![GitHub_Stars](https://img.shields.io/github/stars/gravitational/teleport?style=social&color=white)](https://github.com/gravitational/teleport/stargazers)  
   Identity-native infrastructure access platform for mapping upstream IdP user groups into time-bound, just-in-time Access Requests for SSH, Kubernetes, and databases.
 
-- **[Casbin](https://github.com/casbin/casbin)** [![GitHub stars](https://img.shields.io/github/stars/casbin/casbin?style=social&color=white)](https://github.com/casbin/casbin/stargazers)  
+- **[Casbin](https://github.com/casbin/casbin)** [![GitHub_Stars](https://img.shields.io/github/stars/casbin/casbin?style=social&color=white)](https://github.com/casbin/casbin/stargazers)  
   Authorization library for embedding RBAC with domains/tenants and hierarchical role/group inheritance directly inside Go, Node.js, Python, and Rust apps.
 
-- **[ZITADEL](https://github.com/zitadel/zitadel)** [![GitHub stars](https://img.shields.io/github/stars/zitadel/zitadel?style=social&color=white)](https://github.com/zitadel/zitadel/stargazers)  
+- **[ZITADEL](https://github.com/zitadel/zitadel)** [![GitHub_Stars](https://img.shields.io/github/stars/zitadel/zitadel?style=social&color=white)](https://github.com/zitadel/zitadel/stargazers)  
   Cloud-native open-source identity platform with multi-tenant organizations, project role assignments, and event-sourced audit trails for every membership change.
 
-- **[Casdoor](https://github.com/casdoor/casdoor)** [![GitHub stars](https://img.shields.io/github/stars/casdoor/casdoor?style=social&color=white)](https://github.com/casdoor/casdoor/stargazers)  
+- **[Casdoor](https://github.com/casdoor/casdoor)** [![GitHub_Stars](https://img.shields.io/github/stars/casdoor/casdoor?style=social&color=white)](https://github.com/casdoor/casdoor/stargazers)  
   UI-first open-source IAM platform providing hierarchical organization/group trees, RBAC role assignments, and multi-application group synchronization.
 
-- **[Open Policy Agent (OPA)](https://github.com/open-policy-agent/opa)** [![GitHub stars](https://img.shields.io/github/stars/open-policy-agent/opa?style=social&color=white)](https://github.com/open-policy-agent/opa/stargazers)  
+- **[Open Policy Agent (OPA)](https://github.com/open-policy-agent/opa)** [![GitHub_Stars](https://img.shields.io/github/stars/open-policy-agent/opa?style=social&color=white)](https://github.com/open-policy-agent/opa/stargazers)  
   General-purpose policy engine for evaluating Rego authorization policies directly against JWT `groups` claims and external group bundles.
 
-- **[SpiceDB (AuthZed)](https://github.com/authzed/spicedb)** [![GitHub stars](https://img.shields.io/github/stars/authzed/spicedb?style=social&color=white)](https://github.com/authzed/spicedb/stargazers)  
+- **[SpiceDB (AuthZed)](https://github.com/authzed/spicedb)** [![GitHub_Stars](https://img.shields.io/github/stars/authzed/spicedb?style=social&color=white)](https://github.com/authzed/spicedb/stargazers)  
   Open-source, horizontally scalable Zanzibar-style permissions database built to compute transitive group memberships and fine-grained resource access in milliseconds.
 
-- **[LLDAP (Light LDAP)](https://github.com/lldap/lldap)** [![GitHub stars](https://img.shields.io/github/stars/lldap/lldap?style=social&color=white)](https://github.com/lldap/lldap/stargazers)  
+- **[LLDAP (Light LDAP)](https://github.com/lldap/lldap)** [![GitHub_Stars](https://img.shields.io/github/stars/lldap/lldap?style=social&color=white)](https://github.com/lldap/lldap/stargazers)  
   Lightweight, opinionated authentication server written in Rust offering a clean web UI and GraphQL API for managing users, groups, and custom group attributes.
 
-- **[OpenFGA](https://github.com/openfga/openfga)** [![GitHub stars](https://img.shields.io/github/stars/openfga/openfga?style=social&color=white)](https://github.com/openfga/openfga/stargazers)  
+- **[OpenFGA](https://github.com/openfga/openfga)** [![GitHub_Stars](https://img.shields.io/github/stars/openfga/openfga?style=social&color=white)](https://github.com/openfga/openfga/stargazers)  
   CNCF sandbox authorization engine inspired by Google Zanzibar, ideal for modeling complex nested user groups, team hierarchies, and inherited permissions at scale.
 
-- **[Permify](https://github.com/Permify/permify)** [![GitHub stars](https://img.shields.io/github/stars/Permify/permify?style=social&color=white)](https://github.com/Permify/permify/stargazers)  
+- **[Permify](https://github.com/Permify/permify)** [![GitHub_Stars](https://img.shields.io/github/stars/Permify/permify?style=social&color=white)](https://github.com/Permify/permify/stargazers)  
   Open-source authorization service and modeling language designed to manage multi-tenant organizations, nested groups, and role-based access rules.
 
-- **[Kanidm](https://github.com/kanidm/kanidm)** [![GitHub stars](https://img.shields.io/github/stars/kanidm/kanidm?style=social&color=white)](https://github.com/kanidm/kanidm/stargazers)  
+- **[Kanidm](https://github.com/kanidm/kanidm)** [![GitHub_Stars](https://img.shields.io/github/stars/kanidm/kanidm?style=social&color=white)](https://github.com/kanidm/kanidm/stargazers)  
   Modern, security-hardened identity management server built in Rust featuring nested group resolution, POSIX group GID mapping, and role-based delegated group management.
 
-- **[Ory Keto](https://github.com/ory/keto)** [![GitHub stars](https://img.shields.io/github/stars/ory/keto?style=social&color=white)](https://github.com/ory/keto/stargazers)  
+- **[Ory Keto](https://github.com/ory/keto)** [![GitHub_Stars](https://img.shields.io/github/stars/ory/keto?style=social&color=white)](https://github.com/ory/keto/stargazers)  
   Cloud-native open-source permissions and access control server implementing Zanzibar relationship tuples for nested teams, groups, and RBAC hierarchies.
 
-- **[FreeIPA](https://github.com/freeipa/freeipa)** [![GitHub stars](https://img.shields.io/github/stars/freeipa/freeipa?style=social&color=white)](https://github.com/freeipa/freeipa/stargazers)  
+- **[FreeIPA](https://github.com/freeipa/freeipa)** [![GitHub_Stars](https://img.shields.io/github/stars/freeipa/freeipa?style=social&color=white)](https://github.com/freeipa/freeipa/stargazers)  
   Integrated Linux security domain combining 389 Directory Server and MIT Kerberos with nested user groups, host groups, automember rules, and HBAC/sudo policies.
 
-- **[Samba Active Directory](https://github.com/samba-team/samba)** [![GitHub stars](https://img.shields.io/github/stars/samba-team/samba?style=social&color=white)](https://github.com/samba-team/samba/stargazers)  
+- **[Samba Active Directory](https://github.com/samba-team/samba)** [![GitHub_Stars](https://img.shields.io/github/stars/samba-team/samba?style=social&color=white)](https://github.com/samba-team/samba/stargazers)  
   Open-source Active Directory Domain Controller implementing Windows Security Groups, Distribution Groups, nested group token calculation, and Group Policy Objects (GPOs).
 
-- **[SSSD (System Security Services Daemon)](https://github.com/SSSD/sssd)** [![GitHub stars](https://img.shields.io/github/stars/SSSD/sssd?style=social&color=white)](https://github.com/SSSD/sssd/stargazers)  
+- **[SSSD (System Security Services Daemon)](https://github.com/SSSD/sssd)** [![GitHub_Stars](https://img.shields.io/github/stars/SSSD/sssd?style=social&color=white)](https://github.com/SSSD/sssd/stargazers)  
   System daemon for resolving nested AD/LDAP groups and caching POSIX group memberships on Linux hosts.
 
-- **[OpenLDAP](https://github.com/openldap/openldap)** [![GitHub stars](https://img.shields.io/github/stars/openldap/openldap?style=social&color=white)](https://github.com/openldap/openldap/stargazers)  
+- **[OpenLDAP](https://github.com/openldap/openldap)** [![GitHub_Stars](https://img.shields.io/github/stars/openldap/openldap?style=social&color=white)](https://github.com/openldap/openldap/stargazers)  
   Foundational open-source LDAP implementation featuring the `dynlist` overlay for dynamic attribute-driven group expansion and `memberOf` reverse group membership tracking.
 
-- **[MidPoint (Evolveum)](https://github.com/Evolveum/midpoint)** [![GitHub stars](https://img.shields.io/github/stars/Evolveum/midpoint?style=social&color=white)](https://github.com/Evolveum/midpoint/stargazers)  
+- **[MidPoint (Evolveum)](https://github.com/Evolveum/midpoint)** [![GitHub_Stars](https://img.shields.io/github/stars/Evolveum/midpoint?style=social&color=white)](https://github.com/Evolveum/midpoint/stargazers)  
   Comprehensive open-source Identity Governance and Administration (IGA) engine offering organizational tree structures, dynamic role/group inducements, and access certification campaigns.
 
-- **[Apache Syncope](https://github.com/apache/syncope)** [![GitHub stars](https://img.shields.io/github/stars/apache/syncope?style=social&color=white)](https://github.com/apache/syncope/stargazers)  
+- **[Apache Syncope](https://github.com/apache/syncope)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/syncope?style=social&color=white)](https://github.com/apache/syncope/stargazers)  
   Open-source digital identity manager providing static and dynamic group membership conditions, group ownership delegation, and bidirectional LDAP/SCIM/SQL propagation.
 
-- **[389 Directory Server](https://github.com/389ds/389-ds-base)** [![GitHub stars](https://img.shields.io/github/stars/389ds/389-ds-base?style=social&color=white)](https://github.com/389ds/389-ds-base/stargazers)  
+- **[389 Directory Server](https://github.com/389ds/389-ds-base)** [![GitHub_Stars](https://img.shields.io/github/stars/389ds/389-ds-base?style=social&color=white)](https://github.com/389ds/389-ds-base/stargazers)  
   High-performance enterprise LDAPv3 server supporting static groups (`groupOfNames`), dynamic LDAP URL groups (`groupOfURLs`), and the Auto Membership plugin.
 
-- **[Apache SCIMple](https://github.com/apache/directory-scimple)** [![GitHub stars](https://img.shields.io/github/stars/apache/directory-scimple?style=social&color=white)](https://github.com/apache/directory-scimple/stargazers)  
+- **[Apache SCIMple](https://github.com/apache/directory-scimple)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/directory-scimple?style=social&color=white)](https://github.com/apache/directory-scimple/stargazers)  
   Java implementation for building standards-compliant SCIM 2.0 `/Groups` endpoints with patch operations (`add`, `remove`, `replace`).
 
-- **[Grouper (Internet2)](https://github.com/Internet2/grouper)** [![GitHub stars](https://img.shields.io/github/stars/Internet2/grouper?style=social&color=white)](https://github.com/Internet2/grouper/stargazers)  
+- **[Grouper (Internet2)](https://github.com/Internet2/grouper)** [![GitHub_Stars](https://img.shields.io/github/stars/Internet2/grouper?style=social&color=white)](https://github.com/Internet2/grouper/stargazers)  
   Enterprise open-source access management system built specifically for complex academic and enterprise group hierarchies, composite groups (set intersections/complements), and attestations.
 
-- **[Baton (ConductorOne)](https://github.com/ConductorOne/baton)** [![GitHub stars](https://img.shields.io/github/stars/ConductorOne/baton?style=social&color=white)](https://github.com/ConductorOne/baton/stargazers)  
+- **[Baton (ConductorOne)](https://github.com/ConductorOne/baton)** [![GitHub_Stars](https://img.shields.io/github/stars/ConductorOne/baton?style=social&color=white)](https://github.com/ConductorOne/baton/stargazers)  
   Open-source CLI and SDK framework for syncing users, groups, and entitlements across SaaS apps and infrastructure into standardized C1Z identity graphs for access reviews.
 
-- **[COmanage Registry](https://github.com/Internet2/comanage-registry)** [![GitHub stars](https://img.shields.io/github/stars/Internet2/comanage-registry?style=social&color=white)](https://github.com/Internet2/comanage-registry/stargazers)  
+- **[COmanage Registry](https://github.com/Internet2/comanage-registry)** [![GitHub_Stars](https://img.shields.io/github/stars/Internet2/comanage-registry?style=social&color=white)](https://github.com/Internet2/comanage-registry/stargazers)  
   Open-source collaborative identity and group registry enabling decentralized enrollment flows, expiration dates on group memberships, and LDAP/SCIM provisioning.
 
 > 🧩 **Frameworks for building custom systems**: Combine **Keycloak** or **Authentik** with **FreeIPA / LLDAP**, **OpenFGA**, and **Baton** to build a complete open-source user group management, dynamic RBAC, and access governance platform.
